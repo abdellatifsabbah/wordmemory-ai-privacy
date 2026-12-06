@@ -1,0 +1,49 @@
+
+WordMemory AI Privacy Policy
+
+Effective date: 6 December 2026
+
+WordMemory AI ("the app") is an English vocabulary learning app for Android, operated by WordMemory AI ("we"). Contact us at abdellatif_sabbah@hotmail.com.
+What we collect
+
+    Account data. You sign in through our authentication provider, Clerk. We receive your account identifier and the sign-in details you provide, such as your email address and name.
+    Learning content. The words you add, the AI-generated learning cards (explanations, translations, examples), and any edits you make.
+    Learning activity. Your review ratings and schedule, quiz answers and results, and progress statistics.
+    Settings. Your native language, onboarding choices, and reminder times and quiet hours.
+
+We do not collect your location, contacts, photos or advertising identifiers, and the app contains no ads.
+How we use it
+
+    To run the app: generate cards, store your vocabulary, schedule reviews and show your progress.
+    To protect the service: limit request rates and prevent abuse.
+
+We do not sell your data and do not use it for advertising.
+AI processing
+
+When you ask the app to generate or regenerate a card, the word you entered and your chosen native language are sent to a third-party AI provider to produce the content. Do not enter personal or confidential information as a word.
+Where your data is stored
+
+    On our servers, in a database hosted by our cloud provider, Replit. Data is sent over HTTPS.
+    On your phone. The app keeps a copy of your vocabulary, cards, settings and your next batch of due cards, plus ratings not yet synced. Your sign-in token is kept in the phone's secure storage. This data is cleared when you sign out or delete your account.
+
+Notifications
+
+Reminders are scheduled on your phone. You can turn them off in the app or in Android settings.
+Sharing
+
+We share data only with the service providers needed to run the app: Clerk (sign-in), our hosting and database provider (Replit), and the AI provider described above. We may disclose data if the law requires it.
+Retention and deletion
+
+We keep your data while your account exists. You can delete your account inside the app (Profile tab, then Delete account). Deletion erases your vocabulary, review history, quiz history and preferences from our servers and removes your sign-in identity. We keep only a minimal deletion record (your account identifier and timestamps) so that an old sign-in session cannot recreate the account. To request deletion without the app, email abdellatif_sabbah@hotmail.com.
+Your choices
+
+You can view, edit and export a JSON backup of your learning data in the app, and delete it as above. To report inappropriate AI-generated content, use "Report a problem with this card" in the app or email us.
+Children
+
+The app is not directed to children under 13, and we do not knowingly collect their data.
+Changes
+
+We will post any changes on this page and update the effective date.
+Contact
+
+abdellatif_sabbah@hotmail.com
